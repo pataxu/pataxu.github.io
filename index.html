@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patachu Gaming</title>
+<meta name="description" content="Patachu Gaming: juegos y apps para móvil. Creadores de Idiomix, la app para aprender las 1000 palabras más usadas en inglés e italiano.">
+<link rel="icon" href="img/favicon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@1,800&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#0B0710;--card:#160E20;--ink:#F4EEFB;--muted:#B9A9CC;--purple:#9B30FF;--line:#2A1C3A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+a{color:#D2A8FF}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{text-align:center;padding:48px 0 24px;background:radial-gradient(60% 55% at 50% 40%,#3B1268,transparent 70%)}
+header img{width:min(320px,70vw);height:auto}
+h1,h2{font-family:Saira,Figtree,sans-serif;font-style:italic;font-weight:800;letter-spacing:-.01em;line-height:1.05;margin:0}
+h1{font-size:clamp(2.2rem,7vw,3.4rem);margin-top:8px}
+header p{color:var(--muted);max-width:34em;margin:12px auto 0}
+section{padding:36px 0}
+.app{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:24px}
+.app img{width:96px;height:96px;border-radius:24px}
+.app h2{font-size:2rem}
+.app p{margin:6px 0 0;color:var(--muted)}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:.88rem;font-weight:600}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-weight:700}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:.92rem}
+@media (max-width:560px){.app{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="img/patachu-gaming.webp" alt="Logo de Patachu Gaming" width="480" height="480">
+  <h1>Patachu Gaming</h1>
+  <p>Juegos y apps para móvil, pensados para aprender y pasarlo bien.</p>
+</div></header>
+<main class="wrap">
+  <section>
+    <div class="app">
+      <img src="img/idiomix.png" alt="Icono de Idiomix" width="96" height="96">
+      <div>
+        <h2>Idiomix</h2>
+        <p>Aprende las 1000 palabras más usadas en inglés e italiano con un plan diario, voz nativa grabada, repaso inteligente y sellos en tu pasaporte de idiomas.</p>
+        <div class="tags"><span>Android</span><span>Gratis con anuncios</span><span>Inglés · Italiano</span></div>
+        <div class="links"><a href="idiomix/">Más sobre Idiomix</a><a href="idiomix/privacidad.html">Política de privacidad</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Patachu Gaming</div></footer>
+</body>
+</html>

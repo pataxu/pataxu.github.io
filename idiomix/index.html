@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idiomix</title>
+<meta name="description" content="Idiomix: aprende las 1000 palabras más usadas en inglés e italiano, unos minutos al día.">
+<link rel="icon" href="../img/idiomix.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@700;800&family=Figtree:wght@400;600;700&display=swap">
+<style>
+:root{--bg:#FFFFFF;--ink:#16161A;--muted:#5E5E66;--blue:#2447C6;--yellow:#F2B90F;--line:#E6E6E1}
+@media (prefers-color-scheme:dark){:root{--bg:#0F0F12;--ink:#F2F2EE;--muted:#A3A3AB;--line:#2A2A31}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+a{color:inherit}
+.band{display:grid;grid-template-columns:1fr 1fr}
+.band div{padding:56px max(5vw,20px) 48px;color:#fff;background:var(--blue)}
+.band div+div{background:var(--yellow);color:#201A05}
+h1,h2,h3{font-family:Gabarito,Figtree,sans-serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(2.4rem,7vw,3.6rem)}
+.band p{font-weight:600;margin:12px 0 0;max-width:24em}
+.logo{width:72px;height:72px;border-radius:18px;margin-bottom:18px}
+main{max-width:980px;margin:0 auto;padding:40px 20px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.grid h3{font-size:1.25rem;margin-bottom:6px}
+.grid p{margin:0;color:var(--muted)}
+footer{border-top:1px solid var(--line);max-width:980px;margin:0 auto;padding:20px;color:var(--muted);font-size:.92rem;display:flex;gap:18px;flex-wrap:wrap}
+@media (max-width:700px){.band,.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<section class="band">
+  <div><img class="logo" src="../img/idiomix.png" alt="Icono de Idiomix" width="72" height="72"><h1>Idiomix</h1><p>Las 1000 palabras que más se usan, unos minutos al día.</p></div>
+  <div><h1 style="font-size:clamp(1.8rem,5vw,2.6rem)">Inglés e italiano</h1><p>Con voz nativa grabada y un plan que se adapta a tu tiempo. Próximamente en Google Play.</p></div>
+</section>
+<main>
+  <div class="grid">
+    <div><h3>Un plan diario</h3><p>Eliges 10, 15, 20 o 30 minutos al día. Idiomix te marca el ritmo y te avisa cuando cumples tu objetivo.</p></div>
+    <div><h3>Repaso inteligente</h3><p>Las palabras que fallas vuelven antes y las que ya sabes se espacian, para que no se te olviden.</p></div>
+    <div><h3>Rachas y sellos</h3><p>Cada logro deja un sello en tu pasaporte de idiomas: palabras aprendidas, días seguidos y más.</p></div>
+  </div>
+</main>
+<footer><span>© 2026 Patachu Gaming</span><a href="privacidad.html">Política de privacidad</a><a href="../">Patachu Gaming</a></footer>
+</body>
+</html>
